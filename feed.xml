@@ -5,19 +5,5 @@
 <link>https://etiennegillard.github.io/widget-test/</link>
 <description>A test page for the perso replies widget.</description>
 <language>en</language>
-<item>
-<title>Testing replies from verified people</title>
-<link>https://etiennegillard.github.io/widget-test/</link>
-<guid isPermaLink="true">https://etiennegillard.github.io/widget-test/</guid>
-<pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-<description>A test article that shows replies from verified people under an article.</description>
-</item>
-<item>
-<title>Tester des réponses de personnes vérifiées</title>
-<link>https://etiennegillard.github.io/widget-test/fr/</link>
-<guid isPermaLink="true">https://etiennegillard.github.io/widget-test/fr/</guid>
-<pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-<description>Un article de test qui montre des réponses de personnes vérifiées sous un article.</description>
-</item>
 </channel>
 </rss>
